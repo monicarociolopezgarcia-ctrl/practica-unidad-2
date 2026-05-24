@@ -1,0 +1,126 @@
+
+<script>
+
+document.write("<h1>Mi primer programa con JavaScript</h1>");
+
+document.write("Hola, mi nombre es Monica Rocio Lopez Garcia, tengo 25 años.");
+document.write("<br>");
+document.write("Soy estudiante de Licenciatura en Diseño Gráfico y Animacion Digital en la UAT ");
+document.write("<br>");
+document.write("Estoy cursando noveno cuatrimestre");
+document.write("<br>");
+document.write("Esta es mi primer practica en Visual Studio Code");
+document.write("<br><br>");
+
+document.write("Cálculo de áreas y perímetros");
+document.write("<br><br>");
+
+/* VARIABLES */
+
+/* RECTÁNGULO */
+var baserectangulo;
+var alturarectangulo;
+
+/* ROMBO */
+var diagonalmayor;
+var diagonalmenor;
+var ladorombo;
+
+/* TRAPECIO */
+var basemayor;
+var basemenor;
+var alturatrapecio;
+var lado1trapecio;
+var lado2trapecio;
+
+/* PEDIR DATOS */
+
+/* RECTÁNGULO */
+baserectangulo = prompt("Dame la base del rectángulo");
+alturarectangulo = prompt("Dame la altura del rectángulo");
+
+/* ROMBO */
+diagonalmayor = prompt("Dame la diagonal mayor del rombo");
+diagonalmenor = prompt("Dame la diagonal menor del rombo");
+ladorombo = prompt("Dame el lado del rombo");
+
+/* TRAPECIO */
+basemayor = prompt("Dame la base mayor del trapecio");
+basemenor = prompt("Dame la base menor del trapecio");
+alturatrapecio = prompt("Dame la altura del trapecio");
+lado1trapecio = prompt("Dame el lado 1 del trapecio");
+lado2trapecio = prompt("Dame el lado 2 del trapecio");
+
+
+
+/* CONVERTIR DATOS */
+
+/* RECTÁNGULO */
+baserectangulo = parseInt(baserectangulo);
+alturarectangulo = parseInt(alturarectangulo);
+
+/* ROMBO */
+diagonalmayor = parseInt(diagonalmayor);
+diagonalmenor = parseInt(diagonalmenor);
+ladorombo = parseInt(ladorombo);
+
+/* TRAPECIO */
+basemayor = parseInt(basemayor);
+basemenor = parseInt(basemenor);
+alturatrapecio = parseInt(alturatrapecio);
+lado1trapecio = parseInt(lado1trapecio);
+lado2trapecio = parseInt(lado2trapecio);
+
+/* OPERACIONES */
+
+/* RECTÁNGULO */
+var arearectangulo =
+baserectangulo * alturarectangulo;
+
+var perimetrorectangulo =
+(baserectangulo * 2) + (alturarectangulo * 2);
+
+
+/* ROMBO */
+var arearombo =
+(diagonalmayor * diagonalmenor) / 2;
+
+var perimetrorombo =
+ladorombo * 4;
+
+
+/* TRAPECIO */
+var areatrapecio =
+((basemayor + basemenor) * alturatrapecio) / 2;
+
+var perimetrotrapecio =
+basemayor + basemenor + lado1trapecio + lado2trapecio;
+
+/* RESULTADOS */
+
+document.write("El área del rectángulo es: " + arearectangulo);
+
+document.write("<br>");
+
+document.write("El perímetro del rectángulo es: " + perimetrorectangulo);
+
+document.write("<br><br>");
+
+
+document.write("El área del rombo es: " + arearombo);
+
+document.write("<br>");
+
+document.write("El perímetro del rombo es: " + perimetrorombo);
+
+document.write("<br><br>");
+
+
+document.write("El área del trapecio es: " + areatrapecio);
+
+document.write("<br>");
+
+document.write("El perímetro del trapecio es: " + perimetrotrapecio);
+
+</script>
+
